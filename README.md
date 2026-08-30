@@ -1,9 +1,6 @@
 ### IMS Aarau Student | Angehender Applikationsentwickler
 
-I'm in my 3rd year at IMS Aarau / BBB Baden, splitting time between coursework
-and building things that actually run end-to-end — a recipe app that talks
-to a real API, a booking site for my own barbershop side-business, a trading
-simulator to test strategies without real money on the line.
+I'm in my 3rd year at IMS Aarau / BBB Baden, a long journey that it's already finishing
 
 **Right Now**
 
